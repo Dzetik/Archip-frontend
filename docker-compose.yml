@@ -1,0 +1,7 @@
+services:
+  frontend:
+    image: ghcr.io/dzetik/archip-frontend:${IMAGE_TAG:-latest}
+    container_name: archipelag-frontend
+    ports:
+      - "127.0.0.1:8082:80"
+    restart: unless-stopped
